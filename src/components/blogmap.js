@@ -16,7 +16,7 @@ const blogMap = {
   },
    pdf1: {
     title: "simulations and analysis of GaN-AlGaN hemts↗",
-    snippet: " using Silvaco TCAD and a review of SLCFET architectures",
+    snippet: " and a review of SLCFET architectures",
     path: "/assets/Report.pdf",
   },
   repo7: {
