@@ -2,7 +2,7 @@
 
 E-mail: [pravmalpani@gmail.com](mailto:pravmalpani@gmail.com)
 Instagram: [instagram.com/anavpr.ay](https://instagram.com/anavpr.ay)
-Twitter: [twitter.com/wawawawaluigi](https://x.com/wawawawaluigi)
+Twitter: [twitter.com/planarianvamp](https://x.com/planarianvamp)
 Kitty history: [youtube.com/watch?v=0-Lvv1f5Qu4](https://www.youtube.com/watch?v=0-Lvv1f5Qu4)
 Github: [github.com/thechosen2](https://github.com/thechosen2)
 LinkedIn: [linkedin.com/pranav-malpani](https://eelslap.com/)
