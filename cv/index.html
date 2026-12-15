@@ -12,7 +12,7 @@
 </style>
 <script>
   // Each emailed link looks like /cv/?r=abc123; count it as /cv/abc123, then open the PDF.
-  var match = /[?&]r=([a-z0-9]{6})(?:&|$)/.exec(location.search);
+  var match = /[?&]r=([a-z0-9]{6}|test)(?:&|$)/.exec(location.search);
   var cvPath = '/cv/' + (match ? match[1] : 'direct');
   window.goatcounter = { no_onload: true };
 </script>
