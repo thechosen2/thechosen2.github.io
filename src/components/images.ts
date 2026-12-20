@@ -28,6 +28,11 @@ import img26 from "../assets/camera/26.JPG";
 import img27 from "../assets/camera/27.JPG";
 import img28 from "../assets/camera/28.JPG";
 import img29 from "../assets/camera/29.JPG";
+import img30 from "../assets/camera/30.JPG";
+import img31 from "../assets/camera/31.JPG";
+import img32 from "../assets/camera/32.JPG";
+import img33 from "../assets/camera/33.JPG";
+import img34 from "../assets/camera/34.JPG";
 
 import img1comp from "../assets/camera/compressedImages/1.png";
 import img2comp from "../assets/camera/compressedImages/2.png";
@@ -58,6 +63,11 @@ import img26comp from "../assets/camera/compressedImages/26.JPG";
 import img27comp from "../assets/camera/compressedImages/27.JPG";
 import img28comp from "../assets/camera/compressedImages/28.JPG";
 import img29comp from "../assets/camera/compressedImages/29.JPG";
+import img30comp from "../assets/camera/compressedImages/30.JPG";
+import img31comp from "../assets/camera/compressedImages/31.JPG";
+import img32comp from "../assets/camera/compressedImages/32.JPG";
+import img33comp from "../assets/camera/compressedImages/33.JPG";
+import img34comp from "../assets/camera/compressedImages/34.JPG";
 
 export interface CustomImage extends Image {
   original: string;
@@ -225,5 +235,35 @@ export const images: CustomImage[] = [
     original: img29,
     tags: [],
     caption: "George Everest's Estate. 2026, Raw.",
+  },
+  {
+    src: img30comp,
+    original: img30,
+    tags: [],
+    caption: "Lake Tsomgo, Sikkim. 2026, Raw.",
+  },
+  {
+    src: img31comp,
+    original: img31,
+    tags: [],
+    caption: "Yaks along a hill, Sikkim. 2026, Raw.",
+  },
+  {
+    src: img32comp,
+    original: img32,
+    tags: [],
+    caption: "Chicken coop, Yuksom. 2026, Raw.",
+  },
+  {
+    src: img33comp,
+    original: img33,
+    tags: [],
+    caption: "Shop in Yuksom. 2026, Raw.",
+  },
+  {
+    src: img34comp,
+    original: img34,
+    tags: [],
+    caption: "Doordarshan tower, Gangtok. 2026, Raw.",
   },
 ];

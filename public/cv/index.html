@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pranav Malpani - CV</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2433; background: #fbfbf9; }
+  a { color: #12346b; }
+</style>
+<script>
+  // Each emailed link looks like /cv/?r=abc123; count it as /cv/abc123, then open the PDF.
+  var match = /[?&]r=([a-z0-9]{6}|test)(?:&|$)/.exec(location.search);
+  var cvPath = '/cv/' + (match ? match[1] : 'direct');
+  window.goatcounter = { no_onload: true };
+</script>
+<script data-goatcounter="https://pranavmalpani.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p>Opening CV&hellip; If nothing happens, <a href="Pranav_Malpani_CV.pdf">open the PDF here</a>.</p>
+<script>
+  (function () {
+    var pdf = 'Pranav_Malpani_CV.pdf', done = false, tries = 0;
+    function open() { if (!done) { done = true; location.replace(pdf); } }
+    (function waitForCounter() {
+      var gc = window.goatcounter;
+      if (gc && typeof gc.count === 'function') {
+        try { gc.count({ path: cvPath, title: 'CV' }); } catch (e) {}
+        setTimeout(open, 700);
+      } else if (++tries < 25) {
+        setTimeout(waitForCounter, 100);
+      } else {
+        open();               // counter blocked or slow: open the CV anyway
+      }
+    })();
+  })();
+</script>
+</body>
+</html>
