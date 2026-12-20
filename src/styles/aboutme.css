@@ -29,6 +29,10 @@
 .aboutme-blogstyle > p {
   margin: 2px;
 }
+.aboutme-blogstyle #pfp8 {
+  object-fit: cover;
+  object-position: 50% 58%;
+}
 .links-blogstyle > p {
   margin: 1px;
 }
